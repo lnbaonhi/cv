@@ -1,0 +1,1682 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lê Ngọc Bảo Nhi | Partnership, Campaign Ops &amp; Project Execution</title>
+  <meta name="description" content="Portfolio of Lê Ngọc Bảo Nhi — 2+ years in multi-partner co-marketing, cross-functional project delivery across 150+ branches, regulatory compliance, data-backed growth &amp; AI-augmented workflows." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F6F8FC;
+      --card: #FFFFFF;
+      --navy: #0B132B;
+      --ink: #0F172A;
+      --muted: #475569;
+      --subtle: #64748B;
+      --line: #E2E8F0;
+      --blue: #0068FF;
+      --blue-soft: #EAF2FF;
+      --mint: #00B14F;
+      --mint-soft: #E6F8EE;
+      --amber: #FFB703;
+      --amber-soft: #FFF6D6;
+      --coral: #FF4D6D;
+      --f-display: "Bricolage Grotesque", "Be Vietnam Pro", system-ui, sans-serif;
+      --f-body: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+      --f-mono: "JetBrains Mono", ui-monospace, monospace;
+      --max: 1160px;
+      --gutter: clamp(18px, 4vw, 48px);
+      --shadow: 4px 4px 0 var(--navy);
+      --shadow-lg: 6px 6px 0 var(--navy);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--f-body);
+      font-size: 15.5px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, p, ul, ol { margin: 0; padding: 0; }
+    ul, ol { list-style: none; }
+    a { color: inherit; }
+    button { font: inherit; color: inherit; cursor: pointer; }
+
+    html[data-lang="vi"] body [lang="en"] { display: none !important; }
+    html[data-lang="en"] body [lang="vi"] { display: none !important; }
+
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
+
+    /* Top Status Bar */
+    .statusbar {
+      background: var(--navy);
+      color: #E2E8F0;
+      font-family: var(--f-mono);
+      font-size: 12px;
+      padding: 8px 0;
+      border-bottom: 2px solid var(--navy);
+    }
+    .statusbar .wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .dot-live {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--mint);
+      margin-right: 7px;
+      box-shadow: 0 0 0 3px rgba(0, 177, 79, 0.25);
+    }
+
+    /* Header */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(246, 248, 252, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 2px solid var(--navy);
+    }
+    .header .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      min-height: 62px;
+    }
+    .brand {
+      font-family: var(--f-display);
+      font-weight: 800;
+      font-size: 21px;
+      letter-spacing: -0.02em;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .brand-mark {
+      background: var(--blue);
+      color: #fff;
+      font-size: 13px;
+      padding: 3px 8px;
+      border-radius: 7px;
+      border: 2px solid var(--navy);
+    }
+    .nav {
+      display: flex;
+      gap: 4px;
+      align-items: center;
+      margin-left: auto;
+    }
+    .nav a {
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 8px;
+      transition: background 0.15s;
+    }
+    .nav a:hover { background: var(--blue-soft); color: var(--blue); }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .lang {
+      display: flex;
+      border: 2px solid var(--navy);
+      border-radius: 999px;
+      overflow: hidden;
+      background: var(--card);
+    }
+    .lang button {
+      border: 0;
+      background: transparent;
+      padding: 5px 11px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .lang button[aria-pressed="true"] {
+      background: var(--navy);
+      color: #fff;
+    }
+    .btn-sm {
+      background: var(--blue);
+      color: #fff;
+      border: 2px solid var(--navy);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    @media (max-width: 900px) { .nav { display: none; } }
+
+    /* Shared UI */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--f-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      background: var(--card);
+      border: 2px solid var(--navy);
+      border-radius: 999px;
+      padding: 5px 13px;
+    }
+    .eyebrow-blue { background: var(--blue-soft); color: var(--blue); border-color: var(--blue); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 12px;
+      border: 2px solid var(--navy);
+      background: var(--card);
+      font-weight: 700;
+      font-size: 14.5px;
+      text-decoration: none;
+      box-shadow: var(--shadow);
+      transition: transform 0.12s, box-shadow 0.12s;
+    }
+    .btn:hover { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--navy); }
+    .btn-primary { background: var(--blue); color: #fff; }
+    .btn-mint { background: var(--mint); color: #fff; }
+
+    /* Hero */
+    .hero { padding: clamp(32px, 5vw, 64px) 0 clamp(28px, 4vw, 48px); }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+      gap: clamp(24px, 4vw, 48px);
+      align-items: center;
+    }
+    .hero h1 {
+      font-family: var(--f-display);
+      font-weight: 800;
+      font-size: clamp(34px, 5vw, 58px);
+      line-height: 1.04;
+      letter-spacing: -0.03em;
+      margin: 16px 0 18px;
+      color: var(--navy);
+    }
+    .hero h1 .hl {
+      color: var(--blue);
+      text-decoration: underline;
+      text-decoration-color: var(--amber);
+      text-decoration-thickness: 5px;
+      text-underline-offset: 4px;
+    }
+    .hero-lede {
+      font-size: clamp(15.5px, 1.5vw, 17.5px);
+      color: var(--muted);
+      max-width: 56ch;
+    }
+    .hero-lede b { color: var(--ink); }
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    /* Executive Snapshot Card */
+    .exec-card {
+      background: var(--navy);
+      color: #fff;
+      border: 2px solid var(--navy);
+      border-radius: 20px;
+      padding: 22px;
+      box-shadow: var(--shadow-lg);
+    }
+    .exec-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(255,255,255,0.14);
+      margin-bottom: 16px;
+    }
+    .exec-top h2 {
+      font-family: var(--f-display);
+      font-size: 18px;
+      font-weight: 700;
+    }
+    .exec-badge {
+      font-family: var(--f-mono);
+      font-size: 11px;
+      background: rgba(0, 177, 79, 0.2);
+      color: #6EE7B7;
+      border: 1px solid rgba(0, 177, 79, 0.5);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .exec-list { display: flex; flex-direction: column; gap: 12px; }
+    .exec-row {
+      display: grid;
+      grid-template-columns: 28px minmax(0, 1fr);
+      gap: 10px;
+      align-items: start;
+      font-size: 13.5px;
+      color: #CBD5E1;
+    }
+    .exec-num {
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      background: var(--blue);
+      color: #fff;
+      font-family: var(--f-mono);
+      font-size: 12px;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+    }
+    .exec-row strong { color: #fff; display: block; font-size: 14px; }
+
+    @media (max-width: 880px) {
+      .hero-grid { grid-template-columns: minmax(0, 1fr); }
+    }
+
+    /* KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: clamp(32px, 5vw, 56px);
+    }
+    .kpi {
+      background: var(--card);
+      border: 2px solid var(--navy);
+      border-radius: 16px;
+      padding: 18px 16px;
+      box-shadow: var(--shadow);
+    }
+    .kpi-val {
+      font-family: var(--f-display);
+      font-weight: 800;
+      font-size: clamp(26px, 3vw, 36px);
+      line-height: 1.05;
+      color: var(--blue);
+      letter-spacing: -0.03em;
+    }
+    .kpi-mint .kpi-val { color: var(--mint); }
+    .kpi-lbl {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-top: 6px;
+    }
+    .kpi-sub {
+      font-size: 12px;
+      color: var(--subtle);
+      margin-top: 2px;
+    }
+    @media (max-width: 820px) { .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 460px) { .kpi-grid { grid-template-columns: minmax(0, 1fr); } }
+
+    /* Sections */
+    section { padding: clamp(44px, 6vw, 76px) 0; scroll-margin-top: 70px; }
+    .band { background: var(--card); border-top: 2px solid var(--navy); border-bottom: 2px solid var(--navy); }
+    .sec-head { margin-bottom: clamp(24px, 3.5vw, 36px); max-width: 66ch; }
+    .sec-head h2 {
+      font-family: var(--f-display);
+      font-weight: 800;
+      font-size: clamp(28px, 4vw, 44px);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin-top: 10px;
+      color: var(--navy);
+    }
+    .sec-head p { color: var(--muted); margin-top: 8px; }
+
+    /* JD Fit Matrix */
+    .fit-table {
+      border: 2px solid var(--navy);
+      border-radius: 18px;
+      overflow: hidden;
+      background: var(--card);
+      box-shadow: var(--shadow-lg);
+    }
+    .fit-row {
+      display: grid;
+      grid-template-columns: 0.9fr 1.4fr;
+      border-top: 1.5px solid var(--line);
+    }
+    .fit-row:first-child { border-top: 0; }
+    .fit-head {
+      background: var(--navy);
+      color: #fff;
+      font-family: var(--f-mono);
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .fit-cell { padding: 15px 18px; }
+    .fit-need {
+      background: var(--blue-soft);
+      border-right: 2px solid var(--navy);
+      font-weight: 700;
+      font-size: 14.5px;
+      color: var(--navy);
+    }
+    .fit-head .fit-need { background: var(--navy); color: #fff; border-right-color: rgba(255,255,255,0.2); }
+    .fit-proof { font-size: 14.5px; color: var(--ink); }
+    .fit-proof b { color: var(--blue); }
+    .fit-tag {
+      display: inline-block;
+      font-family: var(--f-mono);
+      font-size: 11px;
+      font-weight: 600;
+      background: var(--mint-soft);
+      color: #065F46;
+      border: 1px solid #A7F3D0;
+      padding: 2px 7px;
+      border-radius: 6px;
+      margin-bottom: 5px;
+    }
+    @media (max-width: 720px) {
+      .fit-row { grid-template-columns: minmax(0, 1fr); }
+      .fit-need { border-right: 0; border-bottom: 1.5px solid var(--line); }
+      .fit-head { display: none; }
+    }
+
+    /* Case Studies with Filter Tabs */
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+    .tab-btn {
+      border: 2px solid var(--navy);
+      background: var(--card);
+      border-radius: 999px;
+      padding: 7px 15px;
+      font-size: 13px;
+      font-weight: 700;
+      transition: all 0.15s;
+    }
+    .tab-btn[aria-selected="true"] {
+      background: var(--navy);
+      color: #fff;
+    }
+    .cases-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+    .case-card {
+      background: var(--card);
+      border: 2px solid var(--navy);
+      border-radius: 18px;
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .case-card.hidden { display: none; }
+    .case-top {
+      padding: 11px 18px;
+      background: var(--blue-soft);
+      border-bottom: 2px solid var(--navy);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--f-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--navy);
+    }
+    .case-card.is-pitch .case-top { background: var(--amber-soft); }
+    .case-card.is-data .case-top { background: var(--mint-soft); }
+    .case-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      flex: 1;
+    }
+    .case-body h3 {
+      font-family: var(--f-display);
+      font-weight: 800;
+      font-size: 22px;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+    .case-meta {
+      font-size: 13px;
+      color: var(--subtle);
+      font-weight: 600;
+    }
+    .case-points {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 14px;
+      color: #1E293B;
+    }
+    .case-points li {
+      position: relative;
+      padding-left: 18px;
+    }
+    .case-points li::before {
+      content: "→";
+      position: absolute;
+      left: 0;
+      color: var(--blue);
+      font-weight: 700;
+    }
+    .case-viz {
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1.5px dashed var(--line);
+    }
+    .flow-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .flow-step {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 8px;
+      border: 1.5px solid var(--navy);
+      background: var(--bg);
+    }
+    .flow-step.done { background: var(--mint-soft); border-color: var(--mint); color: #065F46; }
+    .bar-wrap { display: flex; flex-direction: column; gap: 7px; }
+    .bar-item { display: grid; grid-template-columns: 140px minmax(0, 1fr) 52px; gap: 8px; align-items: center; font-size: 12.5px; }
+    .bar-bg { height: 18px; background: #E2E8F0; border-radius: 5px; overflow: hidden; border: 1.5px solid var(--navy); }
+    .bar-fill { height: 100%; background: var(--blue); }
+    .bar-fill.mint { background: var(--mint); }
+    @media (max-width: 860px) { .cases-grid { grid-template-columns: minmax(0, 1fr); } }
+
+    /* Visual Proof Strip & Gallery */
+    .hero-visual-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 14px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(255,255,255,0.14);
+    }
+    .hv-item {
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1.5px solid rgba(255,255,255,0.22);
+      background: #1E293B;
+      aspect-ratio: 1;
+    }
+    .hv-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .hv-tag {
+      position: absolute;
+      left: 6px;
+      bottom: 6px;
+      background: rgba(11, 19, 43, 0.88);
+      color: #fff;
+      font-family: var(--f-mono);
+      font-size: 9.5px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 5px;
+      border: 1px solid rgba(255,255,255,0.25);
+    }
+
+    .mini-trio {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .mini-shot {
+      border: 1.5px solid var(--navy);
+      border-radius: 10px;
+      overflow: hidden;
+      background: var(--bg);
+      cursor: pointer;
+      transition: transform 0.15s;
+    }
+    .mini-shot:hover { transform: translateY(-2px); }
+    .mini-shot img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; }
+    .mini-shot span {
+      display: block;
+      font-family: var(--f-mono);
+      font-size: 10px;
+      font-weight: 700;
+      padding: 4px 6px;
+      text-align: center;
+      border-top: 1.5px solid var(--navy);
+      background: #fff;
+    }
+
+    .gallery-box {
+      margin-top: 32px;
+      background: var(--card);
+      border: 2px solid var(--navy);
+      border-radius: 20px;
+      padding: clamp(18px, 3vw, 28px);
+      box-shadow: var(--shadow-lg);
+    }
+    .gallery-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    .gallery-head h3 {
+      font-family: var(--f-display);
+      font-size: clamp(20px, 2.5vw, 26px);
+      font-weight: 800;
+      color: var(--navy);
+    }
+    .gallery-head p { font-size: 13.5px; color: var(--muted); max-width: 52ch; }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .gal-card {
+      border: 2px solid var(--navy);
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--bg);
+      box-shadow: 3px 3px 0 var(--navy);
+      cursor: pointer;
+      transition: transform 0.12s, box-shadow 0.12s;
+      display: flex;
+      flex-direction: column;
+    }
+    .gal-card:hover { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--navy); }
+    .gal-card img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; border-bottom: 2px solid var(--navy); }
+    .gal-meta { padding: 9px 10px 10px; display: flex; flex-direction: column; gap: 4px; }
+    .gal-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+    .gal-ch {
+      font-family: var(--f-mono);
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 2px 7px;
+      border-radius: 999px;
+      border: 1.5px solid var(--navy);
+      background: var(--blue-soft);
+      color: var(--navy);
+    }
+    .gal-dt { font-family: var(--f-mono); font-size: 10.5px; color: var(--subtle); }
+    .gal-desc { font-size: 12.5px; color: var(--ink); line-height: 1.38; font-weight: 500; }
+    @media (max-width: 900px) { .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 460px) { .gallery-grid { grid-template-columns: minmax(0, 1fr); } }
+
+    .svg-diagram { width: 100%; height: auto; display: block; }
+
+    /* Lightbox Modal */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(11, 19, 43, 0.86);
+      backdrop-filter: blur(6px);
+      display: none;
+      place-items: center;
+      padding: 20px;
+    }
+    .lightbox.open { display: grid; }
+    .lb-panel {
+      background: #fff;
+      border: 2px solid var(--navy);
+      border-radius: 18px;
+      max-width: 520px;
+      width: 100%;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+    }
+    .lb-panel img { width: 100%; max-height: 68vh; object-fit: contain; background: #F8FAFC; display: block; }
+    .lb-foot {
+      padding: 12px 16px;
+      border-top: 2px solid var(--navy);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .lb-cap { font-size: 13.5px; font-weight: 600; color: var(--navy); }
+    .lb-close {
+      background: var(--navy);
+      color: #fff;
+      border: 0;
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    /* AI Execution System */
+    .ai-shell {
+      background: var(--navy);
+      color: #F8FAFC;
+      border: 2px solid var(--navy);
+      border-radius: 22px;
+      padding: clamp(22px, 4vw, 38px);
+      box-shadow: var(--shadow-lg);
+    }
+    .ai-top-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 24px;
+      align-items: start;
+      margin-bottom: 26px;
+    }
+    .ai-shell h2 {
+      font-family: var(--f-display);
+      font-size: clamp(26px, 3.6vw, 40px);
+      line-height: 1.08;
+      margin: 10px 0;
+      color: #fff;
+    }
+    .ai-shell .muted { color: #CBD5E1; font-size: 15px; }
+    .prompt-box {
+      background: #050914;
+      border: 1.5px solid #334155;
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-family: var(--f-mono);
+      font-size: 12px;
+      line-height: 1.55;
+      color: #E2E8F0;
+    }
+    .prompt-hdr {
+      display: flex;
+      justify-content: space-between;
+      color: #94A3B8;
+      margin-bottom: 8px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #1E293B;
+    }
+    .ai-pillars {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .ai-card {
+      background: rgba(255,255,255,0.06);
+      border: 1.5px solid rgba(255,255,255,0.16);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    .ai-card-num {
+      font-family: var(--f-mono);
+      color: var(--amber);
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .ai-card h3 {
+      font-family: var(--f-display);
+      font-size: 19px;
+      margin: 4px 0 8px;
+      color: #fff;
+    }
+    .ai-card p { font-size: 13.8px; color: #CBD5E1; }
+    .ai-proof {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed rgba(255,255,255,0.18);
+      font-size: 13px;
+      color: #93C5FD;
+    }
+    .ai-stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 22px;
+      align-items: center;
+    }
+    .ai-chip {
+      font-family: var(--f-mono);
+      font-size: 12px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(0, 104, 255, 0.22);
+      border: 1px solid rgba(96, 165, 250, 0.5);
+      color: #EFF6FF;
+    }
+    @media (max-width: 860px) {
+      .ai-top-grid, .ai-pillars { grid-template-columns: minmax(0, 1fr); }
+    }
+
+    /* Experience Timeline */
+    .exp-stack { display: flex; flex-direction: column; gap: 20px; }
+    .exp-card {
+      background: var(--bg);
+      border: 2px solid var(--navy);
+      border-radius: 18px;
+      padding: clamp(20px, 3vw, 28px);
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 260px minmax(0, 1fr);
+      gap: 24px;
+    }
+    .exp-when {
+      display: inline-block;
+      font-family: var(--f-mono);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1.5px solid var(--navy);
+      background: var(--mint-soft);
+      color: #065F46;
+    }
+    .exp-when.past { background: var(--blue-soft); color: var(--blue); }
+    .exp-co {
+      font-family: var(--f-display);
+      font-size: 24px;
+      font-weight: 800;
+      margin: 10px 0 4px;
+    }
+    .exp-role { font-weight: 700; font-size: 14.5px; color: var(--ink); }
+    .exp-scope { font-size: 13px; color: var(--subtle); margin-top: 4px; }
+    .exp-bullets { display: flex; flex-direction: column; gap: 9px; }
+    .exp-bullets li {
+      position: relative;
+      padding-left: 20px;
+      font-size: 14.5px;
+    }
+    .exp-bullets li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.5em;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--blue);
+      border: 1.5px solid var(--navy);
+    }
+    @media (max-width: 780px) { .exp-card { grid-template-columns: minmax(0, 1fr); gap: 14px; } }
+
+    /* Education & Skills */
+    .edu-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .edu-card {
+      background: var(--card);
+      border: 2px solid var(--navy);
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+    .edu-tag {
+      font-family: var(--f-mono);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--blue);
+      text-transform: uppercase;
+    }
+    .edu-card h3 { font-family: var(--f-display); font-size: 18px; margin: 5px 0 4px; }
+    .edu-card p { font-size: 13.5px; color: var(--muted); }
+    @media (max-width: 820px) { .edu-grid { grid-template-columns: minmax(0, 1fr); } }
+
+    /* Contact */
+    .contact-box {
+      background: var(--blue);
+      color: #fff;
+      border: 2px solid var(--navy);
+      border-radius: 22px;
+      box-shadow: var(--shadow-lg);
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      overflow: hidden;
+    }
+    .contact-l {
+      padding: clamp(24px, 4vw, 40px);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .contact-l h2 {
+      font-family: var(--f-display);
+      font-size: clamp(28px, 4vw, 42px);
+      line-height: 1.05;
+    }
+    .contact-l p { color: #DBEAFE; font-size: 15px; max-width: 42ch; }
+    .contact-r {
+      background: var(--card);
+      color: var(--ink);
+      padding: clamp(24px, 4vw, 40px);
+      border-left: 2px solid var(--navy);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 12px;
+    }
+    .c-link {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      padding-bottom: 10px;
+      border-bottom: 1.5px dashed var(--line);
+    }
+    .c-link span { font-family: var(--f-mono); font-size: 11px; color: var(--subtle); text-transform: uppercase; }
+    .c-link strong { font-size: 16px; color: var(--navy); }
+    .c-link:hover strong { color: var(--blue); }
+    @media (max-width: 820px) {
+      .contact-box { grid-template-columns: minmax(0, 1fr); }
+      .contact-r { border-left: 0; border-top: 2px solid var(--navy); }
+    }
+
+    footer { padding: 28px 0; font-size: 13px; color: var(--subtle); }
+    footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+
+    @media print {
+      .statusbar, .header, .tabs, .hero-cta { display: none !important; }
+      body { background: #fff; font-size: 10pt; }
+      .case-card.hidden { display: flex !important; }
+      .exec-card, .case-card, .kpi, .exp-card, .ai-shell, .contact-box { box-shadow: none !important; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="statusbar">
+  <div class="wrap">
+    <span><span class="dot-live"></span><span lang="en">Candidate Portfolio · Associate Partnership &amp; Project Management Executive (Fixed Deposit) — Zalopay</span><span lang="vi">Hồ sơ Năng lực · Associate Partnership &amp; Project Management Executive (Fixed Deposit) — Zalopay</span></span>
+    <span>100% Real Track Record · Built &amp; Verified with AI</span>
+  </div>
+</div>
+
+<header class="header">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="brand-mark">BN</span> Lê Ngọc Bảo Nhi</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#fit"><span lang="en">Role Fit</span><span lang="vi">Độ phù hợp</span></a>
+      <a href="#cases"><span lang="en">Case Studies</span><span lang="vi">Dự án &amp; Case</span></a>
+      <a href="#ai"><span lang="en">AI Workflow</span><span lang="vi">Làm việc với AI</span></a>
+      <a href="#experience"><span lang="en">Experience</span><span lang="vi">Kinh nghiệm</span></a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang" role="group" aria-label="Language toggle">
+        <button type="button" id="lang-en" data-set="en" aria-pressed="true">EN</button>
+        <button type="button" id="lang-vi" data-set="vi" aria-pressed="false">VI</button>
+      </div>
+      <a class="btn-sm" href="#contact"><span lang="en">Contact</span><span lang="vi">Liên hệ</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow eyebrow-blue">
+            <span lang="en">2+ Years · Partner Operations &amp; Cross-Functional PM</span>
+            <span lang="vi">2+ Năm · Quản lý Đối tác &amp; Điều phối Dự án</span>
+          </span>
+          <h1 lang="en">
+            Turning partner agreements into <span class="hl">on-time launches</span> &amp; measurable growth.
+          </h1>
+          <h1 lang="vi">
+            Biến thỏa thuận đối tác thành <span class="hl">triển khai đúng hạn</span> &amp; tăng trưởng đo lường được.
+          </h1>
+          <p class="hero-lede" lang="en">
+            I'm <b>Lê Ngọc Bảo Nhi</b>. Over the past 2+ years at <b>Saigon Co.op</b> and <b>CP Fresh Mart</b>, I have owned end-to-end co-funded partner campaigns, regulatory filings, cross-functional rollouts across <b>150+ branches</b>, and post-campaign budget &amp; data reconciliation — the exact execution engine needed for <b>Zalopay Fixed Deposit</b>.
+          </p>
+          <p class="hero-lede" lang="vi">
+            Tôi là <b>Lê Ngọc Bảo Nhi</b>. Trong hơn 2 năm làm việc tại <b>Saigon Co.op</b> và <b>CP Fresh Mart</b>, tôi trực tiếp vận hành trọn chu trình các chương trình hợp tác đối tác (co-marketing), thủ tục pháp lý, điều phối đa phòng ban trên <b>150+ điểm bán</b> và đối soát ngân sách, dữ liệu sau chiến dịch — đúng năng lực cốt lõi của vị trí <b>Fixed Deposit Partnership &amp; PM tại Zalopay</b>.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#cases"><span lang="en">Explore Case Studies</span><span lang="vi">Xem Case Studies</span></a>
+            <a class="btn" href="#ai"><span lang="en">See My AI Workflow</span><span lang="vi">Xem Quy trình AI</span></a>
+          </div>
+        </div>
+
+        <aside class="exec-card" aria-label="Execution Snapshot">
+          <div class="exec-top">
+            <div style="display:flex;align-items:center;gap:10px;">
+              <img src="./avatar.jpg" alt="Lê Ngọc Bảo Nhi" style="width:44px;height:44px;border-radius:10px;object-fit:cover;object-position:50% 18%;border:1.5px solid rgba(255,255,255,0.45);flex-shrink:0;" />
+              <h2><span lang="en">Live Visual Proof &amp; Execution</span><span lang="vi">Hình ảnh Thực tế &amp; Năng lực</span></h2>
+            </div>
+            <span class="exec-badge">2+ YRS VERIFIED</span>
+          </div>
+          <div class="hero-visual-strip" aria-label="Multi-channel synchronized creative samples">
+            <div class="hv-item">
+              <img src="posts/instore-chan-ga.webp" alt="In-Store promotion asset" />
+              <span class="hv-tag">IN-STORE</span>
+            </div>
+            <div class="hv-item">
+              <img src="posts/website-preorder.webp" alt="Website Pre-order QR asset" />
+              <span class="hv-tag">WEB QR</span>
+            </div>
+            <div class="hv-item">
+              <img src="posts/grabmart-nem.webp" alt="GrabMart partner asset" />
+              <span class="hv-tag">GRABMART</span>
+            </div>
+          </div>
+          <div class="exec-list">
+            <div class="exec-row">
+              <span class="exec-num">01</span>
+              <div><strong><span lang="en">Partner &amp; Legal Alignment</span><span lang="vi">Quản lý Đối tác &amp; Pháp chế</span></strong><span lang="en">Co-funded FMCG supplier campaigns, 3-vendor quoting, contracts &amp; Sở Công Thương regulatory filings.</span><span lang="vi">Chương trình đồng tài trợ với NCC, so sánh 3 báo giá, hợp đồng &amp; đăng ký hồ sơ Sở Công Thương.</span></div>
+            </div>
+            <div class="exec-row">
+              <span class="exec-num">02</span>
+              <div><strong><span lang="en">Cross-Functional "Get Things Done"</span><span lang="vi">Điều phối Đa phòng ban</span></strong><span lang="en">Aligned Sales, Accounting &amp; HR without direct authority — 100% of POSM installed on schedule, 50+ store openings set up.</span><span lang="vi">Phối hợp Kinh doanh, Kế toán &amp; Nhân sự không cần quyền quản lý trực tiếp — 100% POSM lắp đặt đúng tiến độ, setup 50+ cửa hàng mới.</span></div>
+            </div>
+            <div class="exec-row">
+              <span class="exec-num">03</span>
+              <div><strong><span lang="en">Data Literacy &amp; Budget Control</span><span lang="vi">Dữ liệu &amp; Kiểm soát Ngân sách</span></strong><span lang="en">Google Data Analytics (SQL &amp; Excel) + VND 10–100M budget reconciliation + Meta &amp; sell-out funnel diagnostics.</span><span lang="vi">Chứng chỉ Google Data Analytics (SQL &amp; Excel) + đối soát ngân sách 10–100 triệu + phân tích phễu &amp; sell-out.</span></div>
+            </div>
+            <div class="exec-row">
+              <span class="exec-num">04</span>
+              <div><strong><span lang="en">AI-Augmented Governance</span><span lang="vi">Làm việc với AI có Kiểm soát</span></strong><span lang="en">Built this portfolio &amp; daily research/QA guardrails using Claude, ChatGPT, Gemini &amp; Antigravity.</span><span lang="vi">Tự xây dựng website này và bộ quy tắc kiểm soát nghiên cứu/QA hằng ngày bằng Claude, ChatGPT, Gemini &amp; Antigravity.</span></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- KPI STRIP -->
+  <div class="wrap">
+    <ul class="kpi-grid" aria-label="Verified career metrics">
+      <li class="kpi">
+        <div class="kpi-val">150+</div>
+        <div class="kpi-lbl"><span lang="en">Locations Coordinated</span><span lang="vi">Điểm bán Điều phối</span></div>
+        <div class="kpi-sub"><span lang="en">2+ monthly end-to-end campaigns (Co.opSmile &amp; Cheers)</span><span lang="vi">2+ chiến dịch/tháng trên Co.opSmile &amp; Cheers</span></div>
+      </li>
+      <li class="kpi kpi-mint">
+        <div class="kpi-val">+10–15%</div>
+        <div class="kpi-lbl"><span lang="en">Promo vs. Non-Promo Revenue</span><span lang="vi">Doanh thu Kỳ KM so với Kỳ thường</span></div>
+        <div class="kpi-sub"><span lang="en">Driven by channel sell-out &amp; shopper behavior analysis</span><span lang="vi">Từ phân tích dữ liệu bán ra &amp; hành vi khách hàng</span></div>
+      </li>
+      <li class="kpi">
+        <div class="kpi-val">100%</div>
+        <div class="kpi-lbl"><span lang="en">On-Schedule Delivery</span><span lang="vi">Đúng Tiến độ Triển khai</span></div>
+        <div class="kpi-sub"><span lang="en">50+ POSM/collateral items &amp; 50+ new store launches</span><span lang="vi">50+ hạng mục POSM &amp; 50+ đợt khai trương mới</span></div>
+      </li>
+      <li class="kpi kpi-mint">
+        <div class="kpi-val">15,000+</div>
+        <div class="kpi-lbl"><span lang="en">Campaign Participations</span><span lang="vi">Lượt Tham gia Tương tác</span></div>
+        <div class="kpi-sub"><span lang="en">In 14 days (gamification) + VND 100M+ livestream sales</span><span lang="vi">Trong 14 ngày (gamification) + 100 triệu+ livestream</span></div>
+      </li>
+    </ul>
+  </div>
+
+  <!-- ZALOPAY JD FIT MATRIX -->
+  <section id="fit" class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><span lang="en">Transferable Fit · Zero Fluff</span><span lang="vi">Đối chiếu Năng lực · Thực tế 100%</span></span>
+        <h2><span lang="en">How My Track Record Maps to Zalopay Fixed Deposit</span><span lang="vi">Kinh nghiệm thực tế đáp ứng yêu cầu Zalopay Fixed Deposit ra sao</span></h2>
+        <p lang="en">While my background is in modern retail &amp; FMCG rather than banking, the operational cycle—aligning external partners, clearing legal/policy terms, driving non-reporting teams, and auditing numbers—is identical.</p>
+        <p lang="vi">Dù xuất phát điểm từ bán lẻ hiện đại &amp; FMCG chứ chưa trực tiếp làm mảng ngân hàng, quy trình vận hành cốt lõi — thống nhất đối tác ngoài, rà soát pháp lý, thúc đẩy đa phòng ban và đối soát số liệu — hoàn toàn tương đồng.</p>
+      </div>
+
+      <div class="fit-table">
+        <div class="fit-row fit-head">
+          <div class="fit-cell fit-need"><span lang="en">Zalopay FD Requirement</span><span lang="vi">Yêu cầu của Zalopay FD</span></div>
+          <div class="fit-cell"><span lang="en">My Verified Proof (Saigon Co.op &amp; CP Fresh Mart)</span><span lang="vi">Minh chứng Thực tế (Saigon Co.op &amp; CP Fresh Mart)</span></div>
+        </div>
+        <div class="fit-row">
+          <div class="fit-cell fit-need"><span lang="en">1. End-to-End Partnership &amp; Contract / Legal Coordination</span><span lang="vi">1. Quản lý Đối tác &amp; Hợp đồng / Pháp chế (End-to-end)</span></div>
+          <div class="fit-cell fit-proof">
+            <span class="fit-tag">SAIGON CO.OP · CP FRESH MART · AGENCY/PARTNERSHIPS</span>
+            <p lang="en">Ran co-funded supplier programs from promo mechanic design to vendor contracts &amp; payment. Prepared <b>pre-project contracts</b> (Rite Agency), ordered <b>project licenses</b> (MVC Agency), onboarded creator partners (Điền Quân), and cleared <b>Department of Industry &amp; Trade</b> filings without delays.</p>
+            <p lang="vi">Vận hành chương trình đồng tài trợ với nhà cung cấp từ thiết kế cơ chế khuyến mãi đến hợp đồng &amp; thanh toán. Trực tiếp <b>soạn hợp đồng trước khởi động</b> (Rite Agency), hỗ trợ <b>xin giấy phép dự án</b> (MVC Agency), chăm sóc đối tác (Điền Quân) và hoàn tất hồ sơ <b>Sở Công Thương</b> đúng hạn.</p>
+          </div>
+        </div>
+        <div class="fit-row">
+          <div class="fit-cell fit-need"><span lang="en">2. "Get Things Done" Without Direct Authority &amp; Daily Issue Resolution</span><span lang="vi">2. Thực thi "Get Things Done" Đa phòng ban &amp; Xử lý Sự cố</span></div>
+          <div class="fit-cell fit-proof">
+            <span class="fit-tag">150+ BRANCHES · 50+ NSO</span>
+            <p lang="en">Coordinated <b>Sales, Accounting and HR</b> to deliver 2+ monthly campaigns and <b>50+ store openings</b> on time. Built standardized SOPs/decks for frontline teams and resolved daily rollout bottlenecks across 5 channels (Store, Web, GrabMart, ShopeeFood, Lazada).</p>
+            <p lang="vi">Điều phối <b>Kinh doanh, Kế toán và Nhân sự</b> để triển khai 2+ chiến dịch/tháng và <b>50+ đợt khai trương</b> đúng hạn. Chuẩn hóa tài liệu hướng dẫn vận hành cho cửa hàng và xử lý sự cố phát sinh hằng ngày trên 5 kênh bán.</p>
+          </div>
+        </div>
+        <div class="fit-row">
+          <div class="fit-cell fit-need"><span lang="en">3. Growth Planning, Promo QA &amp; Market Research</span><span lang="vi">3. Lập Kế hoạch Tăng trưởng, QA Chiến dịch &amp; Nghiên cứu</span></div>
+          <div class="fit-cell fit-proof">
+            <span class="fit-tag">6+ MONTHLY PROMOS · 6-POINT QA</span>
+            <p lang="en">Built the <b>12-month 2027 activity plan</b> and ran 6+ monthly B2C/B2B promos at CP Fresh Mart. Enforced a <b>6-point pre-publish QA checklist</b> (dates, eligibility, mechanics, links, disclaimers) and structured slide approval workflows so zero promo errors reached customers.</p>
+            <p lang="vi">Xây dựng <b>kế hoạch hoạt động 12 tháng (2027)</b> và triển khai 6+ CTKM B2C/B2B mỗi tháng tại CP Fresh Mart. Áp dụng <b>checklist kiểm tra 6 bước trước khi đăng</b> (ngày, điều kiện, cơ chế, link, lưu ý) và quy trình trình duyệt slide rõ trạng thái để chặn lỗi trước khi tới tay khách hàng.</p>
+          </div>
+        </div>
+        <div class="fit-row">
+          <div class="fit-cell fit-need"><span lang="en">4. Data Literacy, Budget vs. Actual &amp; Monthly Reporting</span><span lang="vi">4. Tư duy Dữ liệu, Theo dõi Ngân sách &amp; Báo cáo Tháng</span></div>
+          <div class="fit-cell fit-proof">
+            <span class="fit-tag">GOOGLE DATA ANALYTICS · SQL · EXCEL</span>
+            <p lang="en">Completed <b>Google Data Analytics Specialization</b> (SQL basics, structured analysis). Used Excel (PivotTable, XLOOKUP, SUMIFS) to track sell-out, forecast demand, reconcile <b>VND 10–100M</b> budgets with Accounting, and turn Meta Business Suite metrics into actionable next steps.</p>
+            <p lang="vi">Hoàn thành chứng chỉ <b>Google Data Analytics</b> (SQL cơ bản, phân tích dữ liệu). Sử dụng Excel (PivotTable, XLOOKUP, SUMIFS) để phân tích sell-out, dự báo nhu cầu, đối soát ngân sách <b>10–100 triệu đồng</b> với Kế toán và chuyển số liệu Meta Business Suite thành hành động tối ưu.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE STUDIES -->
+  <section id="cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow eyebrow-blue"><span lang="en">Case Studies &amp; Execution Artifacts</span><span lang="vi">Case Studies &amp; Quy trình Thực chiến</span></span>
+        <h2><span lang="en">Proof of Work Across Partnerships, PM, Data &amp; Zalopay FD Pitch</span><span lang="vi">Minh chứng Công việc: Đối tác, Quản lý Dự án, Dữ liệu &amp; Đề xuất cho Zalopay FD</span></h2>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Filter case studies">
+        <button type="button" class="tab-btn" role="tab" aria-selected="true" data-filter="all"><span lang="en">All Cases (4)</span><span lang="vi">Tất cả (4)</span></button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="partner"><span lang="en">Partnership &amp; Ops</span><span lang="vi">Đối tác &amp; Vận hành</span></button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="data"><span lang="en">Growth &amp; Data</span><span lang="vi">Tăng trưởng &amp; Dữ liệu</span></button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="pitch"><span lang="en">Zalopay FD Pitch</span><span lang="vi">Đề xuất Zalopay FD</span></button>
+      </div>
+
+      <div class="cases-grid">
+        <!-- CASE 1 -->
+        <article class="case-card" data-cat="partner">
+          <div class="case-top">
+            <span>CASE 01 · PARTNERSHIP &amp; LEGAL COMPLIANCE</span>
+            <span>SAIGON CO.OP</span>
+          </div>
+          <div class="case-body">
+            <h3><span lang="en">Supplier Co-Marketing Lifecycle &amp; Regulatory Clearance</span><span lang="vi">Quản lý Trọn chu trình Hợp tác Đối tác &amp; Hồ sơ Pháp lý</span></h3>
+            <div class="case-meta"><span lang="en">150+ stores · Co.opSmile &amp; Cheers · 2+ programs/month</span><span lang="vi">150+ cửa hàng · Co.opSmile &amp; Cheers · 2+ chương trình/tháng</span></div>
+            <ul class="case-points">
+              <li lang="en"><b>Partner Alignment:</b> Designed co-funded promo mechanics and shopper messaging for FMCG supplier programs, adjusting them to clear policy before submission.</li>
+              <li lang="vi"><b>Thống nhất Đối tác:</b> Thiết kế cơ chế khuyến mãi đồng tài trợ và thông điệp cho chương trình với nhà cung cấp FMCG, điều chỉnh cho phù hợp chính sách trước khi nộp duyệt.</li>
+              <li lang="en"><b>Pre-Submission Risk Check:</b> Advised internal category &amp; supplier teams to rework mechanics that wouldn't clear internal policy or <b>Department of Industry &amp; Trade</b> regulations, preventing launch delays.</li>
+              <li lang="vi"><b>Rà soát Rủi ro Trước nộp:</b> Tư vấn đội ngũ ngành hàng &amp; đối tác điều chỉnh cơ chế chưa khớp chính sách nội bộ hoặc quy định <b>Sở Công Thương</b> để tránh trễ ngày chạy.</li>
+              <li lang="en"><b>Vendor &amp; Budget Control:</b> Compared <b>3 supplier quotes</b> per item, managed contracts/delivery, and reconciled VND 10–100M budgets with Accounting.</li>
+              <li lang="vi"><b>Kiểm soát Vendor &amp; Ngân sách:</b> So sánh <b>3 báo giá</b> mỗi hạng mục, theo dõi hợp đồng/nghiệm thu và đối soát ngân sách 10–100 triệu cùng Kế toán.</li>
+            </ul>
+            <div class="case-viz">
+              <svg class="svg-diagram" viewBox="0 0 480 76" role="img" aria-label="5-step Partner and Legal Clearance Pipeline">
+                <defs>
+                  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0B132B"/>
+                  </marker>
+                </defs>
+                <rect x="2" y="10" width="82" height="54" rx="8" fill="#EAF2FF" stroke="#0B132B" stroke-width="1.5"/>
+                <text x="43" y="29" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0068FF">01. BRIEF</text>
+                <text x="43" y="44" text-anchor="middle" font-size="8.5" fill="#0F172A">Split &amp; Scope</text>
+                <text x="43" y="55" text-anchor="middle" font-size="7.5" fill="#64748B">Partner Sync</text>
+                <line x1="84" y1="37" x2="97" y2="37" stroke="#0B132B" stroke-width="1.5" marker-end="url(#arr)"/>
+
+                <rect x="99" y="10" width="82" height="54" rx="8" fill="#FFF6D6" stroke="#0B132B" stroke-width="1.5"/>
+                <text x="140" y="29" text-anchor="middle" font-size="9.5" font-weight="700" fill="#B45309">02. POLICY</text>
+                <text x="140" y="44" text-anchor="middle" font-size="8.5" fill="#0F172A">Pre-Check</text>
+                <text x="140" y="55" text-anchor="middle" font-size="7.5" fill="#64748B">Risk Filter</text>
+                <line x1="181" y1="37" x2="194" y2="37" stroke="#0B132B" stroke-width="1.5" marker-end="url(#arr)"/>
+
+                <rect x="196" y="10" width="82" height="54" rx="8" fill="#F8FAFC" stroke="#0B132B" stroke-width="1.5"/>
+                <text x="237" y="29" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0B132B">03. LEGAL</text>
+                <text x="237" y="44" text-anchor="middle" font-size="8.5" fill="#0F172A">Sở Công Thương</text>
+                <text x="237" y="55" text-anchor="middle" font-size="7.5" fill="#64748B">Filing &amp; SLA</text>
+                <line x1="278" y1="37" x2="291" y2="37" stroke="#0B132B" stroke-width="1.5" marker-end="url(#arr)"/>
+
+                <rect x="293" y="10" width="82" height="54" rx="8" fill="#EAF2FF" stroke="#0B132B" stroke-width="1.5"/>
+                <text x="334" y="29" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0068FF">04. LAUNCH</text>
+                <text x="334" y="44" text-anchor="middle" font-size="8.5" fill="#0F172A">150+ Branches</text>
+                <text x="334" y="55" text-anchor="middle" font-size="7.5" fill="#64748B">100% On-Time</text>
+                <line x1="375" y1="37" x2="388" y2="37" stroke="#0B132B" stroke-width="1.5" marker-end="url(#arr)"/>
+
+                <rect x="390" y="10" width="88" height="54" rx="8" fill="#E6F8EE" stroke="#00B14F" stroke-width="1.8"/>
+                <text x="434" y="29" text-anchor="middle" font-size="9.5" font-weight="700" fill="#065F46">05. AUDIT ✓</text>
+                <text x="434" y="44" text-anchor="middle" font-size="8.5" fill="#0F172A">Reconcile</text>
+                <text x="434" y="55" text-anchor="middle" font-size="7.5" fill="#047857">VND 10–100M</text>
+              </svg>
+            </div>
+          </div>
+        </article>
+
+        <!-- CASE 2 -->
+        <article class="case-card" data-cat="partner">
+          <div class="case-top">
+            <span>CASE 02 · CROSS-FUNCTIONAL PM &amp; QA</span>
+            <span>CP FRESH MART · SAIGON CO.OP</span>
+          </div>
+          <div class="case-body">
+            <h3><span lang="en">Multi-Channel Execution &amp; Zero-Defect Campaign QA</span><span lang="vi">Điều phối Đa kênh &amp; Kiểm soát Chất lượng Trước Ra mắt</span></h3>
+            <div class="case-meta"><span lang="en">5 channels synchronized · 6+ promos/month · 50+ NSO launches</span><span lang="vi">Đồng bộ 5 kênh · 6+ CTKM/tháng · 50+ đợt khai trương</span></div>
+            <ul class="case-points">
+              <li lang="en"><b>Cross-Functional Governance:</b> Aligned Sales, Accounting &amp; HR against strict NSO and promo deadlines using Gantt calendars &amp; standardized guidelines.</li>
+              <li lang="vi"><b>Điều phối Không Quyền Trực tiếp:</b> Thống nhất tiến độ với Kinh doanh, Kế toán &amp; Nhân sự qua lịch Gantt và tài liệu hướng dẫn chuẩn.</li>
+              <li lang="en"><b>Multi-Channel Sync:</b> Kept offers consistent across <b>In-store, Website Pre-order, GrabMart, ShopeeFood &amp; Lazada</b> — matching each channel's min spend, gift &amp; link.</li>
+              <li lang="vi"><b>Đồng bộ Đa kênh:</b> Giữ chính xác mức hóa đơn tối thiểu, quà tặng &amp; link cho từng kênh (<b>Cửa hàng, Website, GrabMart, ShopeeFood, Lazada</b>).</li>
+              <li lang="en"><b>6-Point Pre-Publish QA &amp; Approval Log:</b> Tracked status (Pending / Needs Edits / Approved) with logged comments so zero promo errors reached customers.</li>
+              <li lang="vi"><b>Checklist QA 6 Bước &amp; Log Duyệt:</b> Theo dõi trạng thái rõ ràng (Chờ duyệt / Cần sửa / Đã duyệt) kèm ghi chú để không sai sót điều kiện khuyến mãi.</li>
+            </ul>
+            <div class="case-viz">
+              <div class="mini-trio">
+                <div class="mini-shot" data-lb="posts/instore-chan-ga.webp" data-cap="In-Store (2–15 Nov): Bill from VND 300k → Free 5-flavour snack">
+                  <img src="posts/instore-chan-ga.webp" loading="lazy" alt="In-Store campaign visual" />
+                  <span>IN-STORE · 300K</span>
+                </div>
+                <div class="mini-shot" data-lb="posts/website-preorder.webp" data-cap="Website Pre-Order (2–15 Nov): Order ahead with QR code">
+                  <img src="posts/website-preorder.webp" loading="lazy" alt="Website pre-order campaign visual" />
+                  <span>WEBSITE QR</span>
+                </div>
+                <div class="mini-shot" data-lb="posts/grabmart-nem.webp" data-cap="GrabMart (2–15 Nov): Orders from VND 350k → Free 300g pork nem">
+                  <img src="posts/grabmart-nem.webp" loading="lazy" alt="GrabMart campaign visual" />
+                  <span>GRABMART · 350K</span>
+                </div>
+              </div>
+              <div class="flow-row">
+                <span class="flow-step">Dates &amp; Min Spend ✓</span>
+                <span class="flow-step">Channel Mechanics ✓</span>
+                <span class="flow-step done">6-Point QA Passed ✓</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CASE 3 -->
+        <article class="case-card is-data" data-cat="data">
+          <div class="case-top">
+            <span>CASE 03 · DATA LITERACY &amp; GROWTH ITERATION</span>
+            <span>META SUITE · SELL-OUT EXCEL</span>
+          </div>
+          <div class="case-body">
+            <h3><span lang="en">Diagnosing Performance Fluctuations Into Next Actions</span><span lang="vi">Phân tích Biến động Chỉ số thành Hành động Tối ưu</span></h3>
+            <div class="case-meta"><span lang="en">19 posts / 11,400+ views (CP Fresh Mart) · promo periods +10–15% revenue vs. non-promo (Saigon Co.op)</span><span lang="vi">19 bài / 11.400+ lượt xem (CP Fresh Mart) · kỳ KM cao hơn 10–15% doanh thu so với kỳ thường (Saigon Co.op)</span></div>
+            <ul class="case-points">
+              <li lang="en"><b>Channel Diagnostic (Meta Business Suite):</b> Lucky-draw Reel reached <b>1,256 people (~4× average image post of 296)</b>; top GrabMart post hit <b>664 (2.2×)</b>, while image posts averaged <b>~1% reaction rate</b> (111 reactions / 9,741 views).</li>
+              <li lang="vi"><b>Chẩn đoán Hiệu suất:</b> Reel bốc thăm đạt <b>1.256 người xem (~4× mức trung bình bài ảnh 296)</b>; bài GrabMart tốt nhất đạt <b>664 (2.2×)</b>, trong khi bài ảnh đạt tỷ lệ tương tác <b>~1%</b>.</li>
+              <li lang="en"><b>Iterative Response:</b> Shifted promo formats toward short product-demo Reels (launched 1 Dec) and added interactive comment CTAs.</li>
+              <li lang="vi"><b>Hành động Tối ưu:</b> Chuyển dịch thêm ưu đãi sang video ngắn (Reel ăn thử 1/12) và bổ sung câu hỏi tăng bình luận.</li>
+              <li lang="en"><b>Sell-Out &amp; Inventory Modeling:</b> Used Excel to allocate promo stock by store velocity, driving <b>+10–15% revenue growth</b> during promo windows.</li>
+              <li lang="vi"><b>Phân tích Sell-out &amp; Tồn kho:</b> Dùng Excel phân bổ hàng khuyến mãi theo sức bán từng điểm bán, giúp doanh số kỳ KM tăng <b>10–15%</b>.</li>
+            </ul>
+            <div class="case-viz">
+              <div class="bar-wrap">
+                <div class="bar-item"><span>Avg Image (17 posts)</span><div class="bar-bg"><div class="bar-fill" style="width:23.6%"></div></div><strong>296</strong></div>
+                <div class="bar-item"><span>Top Image (GrabMart)</span><div class="bar-bg"><div class="bar-fill" style="width:52.9%"></div></div><strong>664</strong></div>
+                <div class="bar-item"><span>Lucky-Draw Reel</span><div class="bar-bg"><div class="bar-fill mint" style="width:100%"></div></div><strong>1,256</strong></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CASE 4: APPLICANT PITCH FOR ZALOPAY FD -->
+        <article class="case-card is-pitch" data-cat="pitch">
+          <div class="case-top">
+            <span>CASE 04 · APPLICANT VALUE PITCH</span>
+            <span>ZALOPAY FIXED DEPOSIT</span>
+          </div>
+          <div class="case-body">
+            <h3><span lang="en">Day-1 Execution &amp; Growth Playbook for Zalopay Fixed Deposit</span><span lang="vi">Đề xuất Vận hành &amp; Tăng trưởng cho Zalopay Fixed Deposit</span></h3>
+            <div class="case-meta"><span lang="en">Pre-interview product research (Zalopay x CIMB Bank Vietnam)</span><span lang="vi">Nghiên cứu sản phẩm trước phỏng vấn (Zalopay x Ngân hàng CIMB Việt Nam)</span></div>
+            <ul class="case-points">
+              <li lang="en"><b>Product Edge Observed:</b> Fully digital term deposit by <b>CIMB Bank</b> inside Zalopay, flexible tenures, and <b>partial principal withdrawal</b> without forfeiting term interest on the remaining balance.</li>
+              <li lang="vi"><b>Lợi thế Sản phẩm:</b> Gửi tiết kiệm có kỳ hạn trực tuyến của <b>Ngân hàng CIMB</b> ngay trên Zalopay, kỳ hạn linh hoạt và <b>rút gốc từng phần</b> trước hạn mà phần còn lại vẫn giữ nguyên lãi suất có kỳ hạn.</li>
+              <li lang="en"><b>Growth &amp; QA Focus:</b> Apply my 6-point QA checklist to monthly FD promos (interest/voucher caps, T&amp;C sync with partner bank, deep-link testing) and pitch <i>"Zero-Fear Liquidity"</i> messaging for first-time savers.</li>
+              <li lang="vi"><b>Trọng tâm Tăng trưởng &amp; QA:</b> Áp dụng checklist QA 6 bước cho chiến dịch FD hằng tháng (hạn mức thưởng, điều khoản ngân hàng đối tác, test deep-link) và nhấn mạnh thông điệp <i>"Gửi có kỳ hạn, vẫn linh hoạt rút một phần"</i>.</li>
+              <li lang="en"><b>MBR Diagnostic Framework:</b> Break down weekly FD drops by layer: <i>Traffic → Tenure Selection → Bank eKYC/OTP Step → Funding Success</i> + <i>Cost-to-Deposit &amp; Rollover Rate</i>.</li>
+              <li lang="vi"><b>Khung Phân tích MBR:</b> Bóc tách nguyên nhân biến động theo từng bước phễu: <i>Xem trang → Chọn kỳ hạn → eKYC/OTP ngân hàng → Nạp tiền thành công</i> + <i>Chi phí/Tiền gửi &amp; Tỷ lệ tái tục</i>.</li>
+            </ul>
+            <div class="case-viz">
+              <svg class="svg-diagram" viewBox="0 0 480 78" role="img" aria-label="Zalopay Fixed Deposit Funnel Diagnostic Blueprint">
+                <rect x="2" y="10" width="106" height="56" rx="8" fill="#EAF2FF" stroke="#0B132B" stroke-width="1.5"/>
+                <text x="55" y="29" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0068FF">1. FD VIEW</text>
+                <text x="55" y="43" text-anchor="middle" font-size="8.2" fill="#0F172A">Rate &amp; Liquidity Hook</text>
+                <text x="55" y="55" text-anchor="middle" font-size="7.5" fill="#64748B">From VND 500K</text>
+                <line x1="108" y1="38" x2="122" y2="38" stroke="#0B132B" stroke-width="1.5" marker-end="url(#arr)"/>
+
+                <rect x="124" y="10" width="106" height="56" rx="8" fill="#F8FAFC" stroke="#0B132B" stroke-width="1.5"/>
+                <text x="177" y="29" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0B132B">2. TENURE</text>
+                <text x="177" y="43" text-anchor="middle" font-size="8.2" fill="#0F172A">Select Term &amp; Promo</text>
+                <text x="177" y="55" text-anchor="middle" font-size="7.5" fill="#64748B">6-Point T&amp;C QA</text>
+                <line x1="230" y1="38" x2="244" y2="38" stroke="#0B132B" stroke-width="1.5" marker-end="url(#arr)"/>
+
+                <rect x="246" y="10" width="106" height="56" rx="8" fill="#FFF6D6" stroke="#0B132B" stroke-width="1.5"/>
+                <text x="299" y="29" text-anchor="middle" font-size="9.5" font-weight="700" fill="#B45309">3. BANK SYNC</text>
+                <text x="299" y="43" text-anchor="middle" font-size="8.2" fill="#0F172A">eKYC / OTP Step</text>
+                <text x="299" y="55" text-anchor="middle" font-size="7.5" fill="#92400E">SLA &amp; Drop Alert</text>
+                <line x1="352" y1="38" x2="366" y2="38" stroke="#0B132B" stroke-width="1.5" marker-end="url(#arr)"/>
+
+                <rect x="368" y="10" width="110" height="56" rx="8" fill="#E6F8EE" stroke="#00B14F" stroke-width="1.8"/>
+                <text x="423" y="29" text-anchor="middle" font-size="9.5" font-weight="700" fill="#065F46">4. FUNDED ✓</text>
+                <text x="423" y="43" text-anchor="middle" font-size="8.2" fill="#0F172A">AUM &amp; Rollover</text>
+                <text x="423" y="55" text-anchor="middle" font-size="7.5" fill="#047857">MBR Attribution</text>
+              </svg>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- REAL CAMPAIGN VISUAL GALLERY -->
+      <div class="gallery-box">
+        <div class="gallery-head">
+          <div>
+            <h3><span lang="en">Shipped Multi-Channel Campaign Visuals (Click to Inspect)</span><span lang="vi">Hình ảnh Chiến dịch Đa kênh Đã Triển khai (Bấm để phóng to)</span></h3>
+            <p lang="en">Planned, copywritten, designed, and QA-checked end-to-end across partner delivery platforms, website pre-order, and physical stores (CP Fresh Mart, 10–12/2026).</p>
+            <p lang="vi">Trực tiếp lên lịch, viết nội dung, thiết kế và kiểm tra chéo (QA) từ đầu đến cuối trên các nền tảng đối tác, website và cửa hàng (CP Fresh Mart, 10–12/2026).</p>
+          </div>
+          <span class="eyebrow eyebrow-blue">8 VERIFIED ASSETS · 5 CHANNELS</span>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gal-card" data-lb="posts/instore-chan-ga.webp" data-cap="In-Store (2–15/11): Hóa đơn từ 300k → Tặng chân gà 5 vị">
+            <img src="posts/instore-chan-ga.webp" loading="lazy" alt="In-store promotion visual" />
+            <div class="gal-meta">
+              <div class="gal-top"><span class="gal-ch">In-Store</span><span class="gal-dt">2–15/11</span></div>
+              <div class="gal-desc"><span lang="en">Bill ≥300k → free 5-flavour snack</span><span lang="vi">Hóa đơn ≥300k → tặng chân gà 5 vị</span></div>
+            </div>
+          </div>
+
+          <div class="gal-card" data-lb="posts/website-preorder.webp" data-cap="Website Pre-Order (2–15/11): Đặt trước lấy ngay kèm QR">
+            <img src="posts/website-preorder.webp" loading="lazy" alt="Website preorder visual" />
+            <div class="gal-meta">
+              <div class="gal-top"><span class="gal-ch">Website QR</span><span class="gal-dt">2–15/11</span></div>
+              <div class="gal-desc"><span lang="en">Order ahead &amp; pickup via QR code</span><span lang="vi">Đặt trước, lấy ngay qua mã QR</span></div>
+            </div>
+          </div>
+
+          <div class="gal-card" data-lb="posts/grabmart-nem.webp" data-cap="GrabMart (2–15/11): Đơn từ 350k → Tặng nem thịt 300g">
+            <img src="posts/grabmart-nem.webp" loading="lazy" alt="GrabMart promotion visual" />
+            <div class="gal-meta">
+              <div class="gal-top"><span class="gal-ch">GrabMart</span><span class="gal-dt">2–15/11</span></div>
+              <div class="gal-desc"><span lang="en">Order ≥350k → free 300g pork nem</span><span lang="vi">Đơn ≥350k → tặng nem thịt 300g</span></div>
+            </div>
+          </div>
+
+          <div class="gal-card" data-lb="posts/grabmart-voucher.webp" data-cap="GrabMart (2–30/12): 6 bậc voucher giảm 5–19% theo giá trị đơn">
+            <img src="posts/grabmart-voucher.webp" loading="lazy" alt="GrabMart tiered voucher visual" />
+            <div class="gal-meta">
+              <div class="gal-top"><span class="gal-ch">GrabMart</span><span class="gal-dt">2–30/12</span></div>
+              <div class="gal-desc"><span lang="en">6 tiered vouchers (5–19% off)</span><span lang="vi">6 bậc voucher giảm 5–19%</span></div>
+            </div>
+          </div>
+
+          <div class="gal-card" data-lb="posts/shopeefood-com-chien.webp" data-cap="ShopeeFood (23–29/10): Đơn từ 300k → Tặng cơm chiên 190g">
+            <img src="posts/shopeefood-com-chien.webp" loading="lazy" alt="ShopeeFood fried rice promo visual" />
+            <div class="gal-meta">
+              <div class="gal-top"><span class="gal-ch">ShopeeFood</span><span class="gal-dt">23–29/10</span></div>
+              <div class="gal-desc"><span lang="en">Busy-day meal hook (≥300k)</span><span lang="vi">Góc bữa nhanh ngày bận (≥300k)</span></div>
+            </div>
+          </div>
+
+          <div class="gal-card" data-lb="posts/shopeefood-com-ga-cay.webp" data-cap="ShopeeFood (23–29/11): Đơn từ 300k → Tặng cơm chiên gà cay">
+            <img src="posts/shopeefood-com-ga-cay.webp" loading="lazy" alt="ShopeeFood spicy chicken rice visual" />
+            <div class="gal-meta">
+              <div class="gal-top"><span class="gal-ch">ShopeeFood</span><span class="gal-dt">23–29/11</span></div>
+              <div class="gal-desc"><span lang="en">Family meal angle (≥300k)</span><span lang="vi">Góc bữa cơm gia đình (≥300k)</span></div>
+            </div>
+          </div>
+
+          <div class="gal-card" data-lb="posts/lazada-snack.webp" data-cap="Lazada (9–14/11): Đơn từ 350k → Tặng snack da cá 50g">
+            <img src="posts/lazada-snack.webp" loading="lazy" alt="Lazada promotion visual" />
+            <div class="gal-meta">
+              <div class="gal-top"><span class="gal-ch">Lazada</span><span class="gal-dt">9–14/11</span></div>
+              <div class="gal-desc"><span lang="en">Order ≥350k → free fish-skin snack</span><span lang="vi">Đơn ≥350k → tặng snack da cá</span></div>
+            </div>
+          </div>
+
+          <div class="gal-card" data-lb="posts/mua2tang1.webp" data-cap="In-Store (21–28/11): Mua 2 tặng 1 đùi gà karaage 1kg">
+            <img src="posts/mua2tang1.webp" loading="lazy" alt="Buy 2 get 1 in-store promo visual" />
+            <div class="gal-meta">
+              <div class="gal-top"><span class="gal-ch">In-Store</span><span class="gal-dt">21–28/11</span></div>
+              <div class="gal-desc"><span lang="en">Buy 2 get 1 offer — instant read</span><span lang="vi">Mua 2 tặng 1 — đọc hiểu ngay</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI WORKFLOW SHOWCASE -->
+  <section id="ai" class="band">
+    <div class="wrap">
+      <div class="ai-shell">
+        <div class="ai-top-grid">
+          <div>
+            <span class="eyebrow" style="background:rgba(255,255,255,0.1);color:#FDE68A;border-color:rgba(253,230,138,0.4);">
+              <span lang="en">AI-Augmented Execution System</span>
+              <span lang="vi">Hệ thống Làm việc cùng AI</span>
+            </span>
+            <h2>
+              <span lang="en">How I Use AI to Move Faster Without Losing Control</span>
+              <span lang="vi">Cách tôi dùng AI để tăng tốc vận hành mà vẫn kiểm soát 100% chất lượng</span>
+            </h2>
+            <p class="muted" lang="en">
+              Anyone can generate text with AI. What differentiates reliable operators in regulated, multi-partner environments is building <b>structured guardrails, source-verification habits, and automated cross-checks</b> — including designing and shipping this portfolio website directly with AI.
+            </p>
+            <p class="muted" lang="vi">
+              Ai cũng có thể nhờ AI viết nháp. Điều tạo nên khác biệt trong môi trường nhiều đối tác và quy định chặt chẽ là khả năng thiết lập <b>bộ quy tắc kiểm soát (guardrails), thói quen đối chiếu nguồn gốc và rà soát lỗi tự động</b> — thể hiện trực tiếp qua chính website portfolio này.
+            </p>
+          </div>
+
+          <div class="prompt-box" aria-label="Sample AI Guardrail Protocol">
+            <div class="prompt-hdr">
+              <span>GUARDRAIL_SPEC.md</span>
+              <span>HUMAN-IN-THE-LOOP</span>
+            </div>
+            <div><span style="color:#60A5FA;">01_TRUTH_ANCHOR:</span> Never invent metrics, dates, or T&amp;Cs. Every figure must trace back to master Excel / signed partner brief.</div>
+            <div style="margin-top:6px;"><span style="color:#34D399;">02_QA_DIFF_CHECK:</span> Cross-verify promo mechanics, min spend, eligibility &amp; disclaimers across banner copy, T&amp;C doc, and staging UI.</div>
+            <div style="margin-top:6px;"><span style="color:#FBBF24;">03_REGULATORY_SOURCE:</span> Flag any compliance claims (Sở Công Thương / partner bank terms) with explicit primary source links for Legal review.</div>
+          </div>
+        </div>
+
+        <!-- AI ARCHITECTURE DIAGRAM -->
+        <div style="background:rgba(255,255,255,0.04);border:1.5px solid rgba(255,255,255,0.14);border-radius:14px;padding:14px 16px;margin-bottom:20px;">
+          <svg class="svg-diagram" viewBox="0 0 820 92" role="img" aria-label="AI Human-in-the-Loop Execution Architecture">
+            <defs>
+              <marker id="arr-w" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#60A5FA"/>
+              </marker>
+            </defs>
+            <rect x="4" y="12" width="180" height="68" rx="10" fill="#1E293B" stroke="#60A5FA" stroke-width="1.5"/>
+            <text x="94" y="34" text-anchor="middle" font-size="11" font-weight="700" fill="#93C5FD">1. INPUT &amp; GUARDRAILS</text>
+            <text x="94" y="51" text-anchor="middle" font-size="10.5" fill="#F8FAFC">Raw Excel + Signed Brief</text>
+            <text x="94" y="66" text-anchor="middle" font-size="9.5" fill="#94A3B8">Brand Tone &amp; Legal Rules</text>
+            <line x1="184" y1="46" x2="210" y2="46" stroke="#60A5FA" stroke-width="1.8" marker-end="url(#arr-w)"/>
+
+            <rect x="212" y="12" width="180" height="68" rx="10" fill="#1E293B" stroke="#FBBF24" stroke-width="1.5"/>
+            <text x="302" y="34" text-anchor="middle" font-size="11" font-weight="700" fill="#FDE68A">2. PARALLEL AI ENGINE</text>
+            <text x="302" y="51" text-anchor="middle" font-size="10.5" fill="#F8FAFC">Claude · ChatGPT · Gemini</text>
+            <text x="302" y="66" text-anchor="middle" font-size="9.5" fill="#94A3B8">Research, Drafts &amp; Web Code</text>
+            <line x1="392" y1="46" x2="418" y2="46" stroke="#60A5FA" stroke-width="1.8" marker-end="url(#arr-w)"/>
+
+            <rect x="420" y="12" width="180" height="68" rx="10" fill="#1E293B" stroke="#34D399" stroke-width="1.5"/>
+            <text x="510" y="34" text-anchor="middle" font-size="11" font-weight="700" fill="#6EE7B7">3. CROSS-CHECK QA</text>
+            <text x="510" y="51" text-anchor="middle" font-size="10.5" fill="#F8FAFC">Diff Check vs. Source Files</text>
+            <text x="510" y="66" text-anchor="middle" font-size="9.5" fill="#94A3B8">Zero-Defect Price &amp; T&amp;C</text>
+            <line x1="600" y1="46" x2="626" y2="46" stroke="#60A5FA" stroke-width="1.8" marker-end="url(#arr-w)"/>
+
+            <rect x="628" y="12" width="188" height="68" rx="10" fill="#0068FF" stroke="#93C5FD" stroke-width="1.8"/>
+            <text x="722" y="34" text-anchor="middle" font-size="11" font-weight="700" fill="#DBEAFE">4. HUMAN SIGN-OFF ✓</text>
+            <text x="722" y="51" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">Final Stakeholder Call</text>
+            <text x="722" y="66" text-anchor="middle" font-size="9.5" fill="#EFF6FF">Partner &amp; Legal Ready</text>
+          </svg>
+        </div>
+
+        <div class="ai-pillars">
+          <div class="ai-card">
+            <div class="ai-card-num">01 / PARALLEL INTELLIGENCE</div>
+            <h3><span lang="en">Faster, Better-Grounded Decisions</span><span lang="vi">Ra quyết định nhanh với đầy đủ dữ kiện</span></h3>
+            <p lang="en">Synthesize regulatory rules, competitor benchmarks, and target customer profiles simultaneously before committing budget or proposing mechanics.</p>
+            <p lang="vi">Tổng hợp đồng thời quy định pháp lý, đối thủ và chân dung khách hàng trước khi chốt đề xuất hay phân bổ ngân sách.</p>
+            <div class="ai-proof"><b><span lang="en">Real Proof:</span><span lang="vi">Thực tế:</span></b> <span lang="en">Built the 12-month 2027 CP Fresh Mart calendar by cross-referencing promotion regulations, retail benchmarks, and brand shopper fit in parallel.</span><span lang="vi">Xây lịch hoạt động 12 tháng năm 2027 cho CP Fresh Mart bằng cách đối chiếu song song quy định KM, đối thủ bán lẻ và tệp khách mục tiêu.</span></div>
+          </div>
+
+          <div class="ai-card">
+            <div class="ai-card-num">02 / MULTI-WORKSTREAM BANDWIDTH</div>
+            <h3><span lang="en">Parallel Project Delivery</span><span lang="vi">Chạy nhiều đầu việc lớn song song</span></h3>
+            <p lang="en">Use AI to scaffold briefs, slide structures, and first-pass specs so human bandwidth stays focused on partner alignment, mechanics, and numbers.</p>
+            <p lang="vi">Giao AI dựng khung brief, cấu trúc slide và bản nháp đầu để tập trung toàn lực vào cơ chế, số liệu và làm việc với các phòng ban.</p>
+            <div class="ai-proof"><b><span lang="en">Real Proof:</span><span lang="vi">Thực tế:</span></b> <span lang="en">Delivered monthly B2C/B2B promo plans, 3–5 NSO visual briefs, and the 2027 annual proposal within the same month with zero missed deadlines.</span><span lang="vi">Hoàn thành đồng thời kế hoạch KM tháng B2C/B2B, brief khai trương 3–5 cửa hàng và đề xuất năm 2027 trong cùng một tháng, đúng hạn 100%.</span></div>
+          </div>
+
+          <div class="ai-card">
+            <div class="ai-card-num">03 / PRE-LAUNCH ERROR INTERCEPTION</div>
+            <h3><span lang="en">Automated Cross-Check QA</span><span lang="vi">Rà soát &amp; Chặn lỗi Trước Triển khai</span></h3>
+            <p lang="en">Run AI-assisted consistency checks across multi-tab proposals, design dimensions, and pricing/T&amp;C tables to catch discrepancies at the desk.</p>
+            <p lang="vi">Rà chéo sự nhất quán giữa các phần đề xuất, thông số thiết kế và bảng giá/điều khoản để sửa lỗi ngay trên bàn làm việc.</p>
+            <div class="ai-proof"><b><span lang="en">Real Proof:</span><span lang="vi">Thực tế:</span></b> <span lang="en">Cross-checked figures across proposals, print specs, and master price lists prior to production — eliminating costly print/promo rework.</span><span lang="vi">Đối chiếu số liệu xuyên suốt file đề xuất, kích thước in và bảng giá gốc trước khi sản xuất — tránh sai sót phát sinh chi phí.</span></div>
+          </div>
+
+          <div class="ai-card">
+            <div class="ai-card-num">04 / GOVERNANCE &amp; WEB BUILDING</div>
+            <h3><span lang="en">Strict Output Control &amp; Rapid Prototyping</span><span lang="vi">Kiểm soát Đầu ra &amp; Dựng Sản phẩm số</span></h3>
+            <p lang="en">Author custom brand/data instructions for AI, verify 100% of numbers against raw files, and collaborate with AI coding tools to ship web portfolios &amp; interactive tools.</p>
+            <p lang="vi">Tự viết bộ hướng dẫn chuẩn thương hiệu/dữ liệu cho AI, đối chiếu 100% số liệu với file gốc và trực tiếp dựng website portfolio bằng công cụ AI.</p>
+            <div class="ai-proof"><b><span lang="en">Real Proof:</span><span lang="vi">Thực tế:</span></b> <span lang="en">Built and iterated multiple bilingual portfolio web apps using Antigravity, Claude, ChatGPT, and Gemini.</span><span lang="vi">Tự thiết kế và hoàn thiện các trang portfolio song ngữ bằng Antigravity, Claude, ChatGPT và Gemini.</span></div>
+          </div>
+        </div>
+
+        <div class="ai-stack">
+          <span style="font-family:var(--f-mono);font-size:12px;color:#94A3B8;margin-right:6px;">ACTIVE STACK:</span>
+          <span class="ai-chip">Claude</span>
+          <span class="ai-chip">ChatGPT</span>
+          <span class="ai-chip">Gemini</span>
+          <span class="ai-chip">Antigravity (Web &amp; Decks)</span>
+          <span class="ai-chip">Canva AI</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE & EDUCATION -->
+  <section id="experience">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><span lang="en">Verified Career History</span><span lang="vi">Lịch sử Công tác Thực tế</span></span>
+        <h2><span lang="en">Experience, Education &amp; Core Toolkit</span><span lang="vi">Kinh nghiệm, Học vấn &amp; Công cụ</span></h2>
+      </div>
+
+      <div class="exp-stack">
+        <article class="exp-card">
+          <div>
+            <span class="exp-when"><span lang="en">10/2026 – Present</span><span lang="vi">10/2026 – Hiện tại</span></span>
+            <h3 class="exp-co">CP Fresh Mart</h3>
+            <p class="exp-role">New Model Development Staff (Retail Marketing &amp; Activation)</p>
+            <p class="exp-scope"><span lang="en">C.P. Vietnam Corporation · 14-store chain · HCMC</span><span lang="vi">C.P. Việt Nam · Chuỗi 14 cửa hàng · TP.HCM</span></p>
+          </div>
+          <ul class="exp-bullets">
+            <li lang="en"><b>Annual &amp; Monthly Growth Planning:</b> Built the <b>2027 12-month trade marketing calendar</b> (events, indoor/outdoor POSM kit, in-store sampling &amp; voice-off pilots) and planned <b>6+ monthly B2C/B2B promotions</b>.</li>
+            <li lang="vi"><b>Lập kế hoạch Năm &amp; Tháng:</b> Xây dựng <b>kế hoạch trade marketing 2027 (12 tháng)</b> gồm lịch sự kiện, bộ POSM, thí điểm sampling/voice-off; triển khai <b>6+ CTKM B2C/B2B mỗi tháng</b>.</li>
+            <li lang="en"><b>Multi-Channel Campaign &amp; Vendor Execution:</b> Managed promo content across <b>Lazada, ShopeeFood, GrabMart, website pre-order &amp; in-store</b> (19 posts / 11,400+ views in 2 months); prepared visual briefs for <b>3–5 new store openings</b> and aligned printers/vendors on quotes &amp; production timelines.</li>
+            <li lang="vi"><b>Triển khai Đa kênh &amp; Vendor:</b> Phụ trách nội dung khuyến mãi trên <b>Lazada, ShopeeFood, GrabMart, website &amp; cửa hàng</b> (19 bài / 11.400+ lượt xem trong 2 tháng); chuẩn bị brief hình ảnh cho <b>3–5 cửa hàng mới</b>, làm việc với nhà in/vendor về báo giá &amp; tiến độ.</li>
+            <li lang="en"><b>Operations Monitoring &amp; Data QA:</b> Monitored store execution, resolved daily issues, analyzed sales/transaction volumes/traffic/feedback, and built a Gantt calendar, Excel report template &amp; 6-point pre-publish QA checklist.</li>
+            <li lang="vi"><b>Giám sát Vận hành &amp; QA Dữ liệu:</b> Theo dõi triển khai tại điểm bán, xử lý sự cố hằng ngày, phân tích doanh số/lượng giao dịch/phản hồi; dựng lịch Gantt, mẫu báo cáo Excel &amp; checklist QA 6 bước.</li>
+          </ul>
+        </article>
+
+        <article class="exp-card">
+          <div>
+            <span class="exp-when past">10/2024 – 08/2026</span>
+            <h3 class="exp-co">Saigon Co.op</h3>
+            <p class="exp-role">Marketing Executive (Trade Marketing)</p>
+            <p class="exp-scope">Saigon Co.op Bach Hoa Co., Ltd.<br/>Co.opSmile (130+ stores) · Cheers (20+ stores)</p>
+          </div>
+          <ul class="exp-bullets">
+            <li lang="en"><b>Co-Funded Partner Programs &amp; Legal Compliance:</b> Built win-win promotion schemes with FMCG suppliers (mechanics, funding split, messaging); reworked non-compliant proposals pre-submission and filed registrations with the <b>Department of Industry &amp; Trade</b>.</li>
+            <li lang="vi"><b>Hợp tác Đối tác &amp; Pháp lý:</b> Xây dựng chương trình đồng tài trợ cùng NCC FMCG (cơ chế, chi phí, thông điệp); rà soát chỉnh sửa các điểm vướng chính sách trước khi nộp hồ sơ đăng ký <b>Sở Công Thương</b>.</li>
+            <li lang="en"><b>Cross-Functional Network Rollout:</b> Executed an average of <b>2 promotions/month across 150+ stores</b> and coordinated <b>50+ new store openings (NSO)</b> with Sales, Accounting &amp; HR; promo periods delivered <b>10–15% higher revenue</b> than non-promo periods.</li>
+            <li lang="vi"><b>Triển khai Đa phòng ban:</b> Vận hành <b>2 CTKM/tháng trên 150+ cửa hàng</b> và điều phối <b>50+ đợt khai trương mới (NSO)</b> cùng Kinh doanh, Kế toán &amp; Nhân sự — doanh thu kỳ KM cao hơn <b>10–15%</b> so với kỳ không khuyến mãi.</li>
+            <li lang="en"><b>POSM, Budget &amp; Data Control:</b> Managed <b>50+ POSM items</b> (3-supplier quotes, contracts, payment, photo audit — <b>100% on schedule</b>); analyzed sell-out/inventory in Excel to allocate stock; reconciled <strong>VND 10–100M</strong> budgets with Accounting.</li>
+            <li lang="vi"><b>Kiểm soát POSM, Ngân sách &amp; Dữ liệu:</b> Quản lý <b>50+ hạng mục POSM</b> (3 báo giá, hợp đồng, thanh toán, nghiệm thu ảnh — <b>100% đúng hạn</b>); phân tích sell-out/tồn kho bằng Excel để chia hàng; đối soát ngân sách <strong>10–100 triệu</strong> cùng Kế toán.</li>
+            <li lang="en"><b>Digital Engagement &amp; Omnichannel:</b> Co-ran gamification (<b>15,000+ participations in 14 days</b>), end-to-end livestream commerce (<b>VND 100M+ revenue</b>, 70–80 concurrent viewers), and Facebook/Zalo OA brand content.</li>
+            <li lang="vi"><b>Tương tác Số &amp; Đa kênh:</b> Vận hành gamification (<b>15.000+ lượt tham gia/14 ngày</b>), livestream bán hàng (<b>100 triệu+ doanh thu</b>, 70–80 người xem cùng lúc) và nội dung Facebook/Zalo OA.</li>
+          </ul>
+        </article>
+
+        <article class="exp-card">
+          <div>
+            <span class="exp-when past">2021 – 03/2024</span>
+            <h3 class="exp-co">Agency &amp; Partnerships</h3>
+            <p class="exp-role">Account Intern · Account Planner Intern · YouTube Partnership</p>
+            <p class="exp-scope">MVC Agency (12/2023–03/2024) · Rite Agency (01–05/2022) · Điền Quân (05–07/2021) · Savyu (03–05/2021)</p>
+          </div>
+          <ul class="exp-bullets">
+            <li lang="en"><b>MVC Agency (Account Intern, 12/2023–03/2024):</b> Assisted Account Manager with pre-project licensing, visual brief alignment, and cross-team execution (<b>IT, Admin, HR, Design</b>) to resolve live issues; structured raw data in <b>Excel</b> for daily/weekly client reports.</li>
+            <li lang="vi"><b>MVC Agency (Account Intern, 12/2023–03/2024):</b> Hỗ trợ xin giấy phép dự án, chuẩn hóa brief và phối hợp <b>IT, Hành chính, Nhân sự, Thiết kế</b> xử lý sự cố; xử lý dữ liệu bằng <b>Excel</b> để lập báo cáo ngày/tuần cho khách hàng.</li>
+            <li lang="en"><b>Rite Agency (Account Planner Intern, 01–05/2022):</b> Met directly with clients to align project specs &amp; objectives, <b>prepared contracts prior to project start</b>, consolidated meeting recaps for internal teams, and tracked daily/weekly client updates.</li>
+            <li lang="vi"><b>Rite Agency (Account Planner Intern, 01–05/2022):</b> Họp trực tiếp cùng khách hàng chốt yêu cầu dự án, <b>soạn hợp đồng trước khi khởi động</b>, tổng hợp biên bản cho đội ngũ nội bộ và cập nhật tiến độ hằng ngày/tuần.</li>
+            <li lang="en"><b>Điền Quân Media &amp; Savyu (2021):</b> Onboarded and maintained <b>YouTube Creator partnerships</b> (Điền Quân, 05–07/2021) and supported in-store user adoption for the <b>Savyu</b> mobile app (03–05/2021).</li>
+            <li lang="vi"><b>Điền Quân Media &amp; Savyu (2021):</b> Tìm kiếm và duy trì quan hệ <b>đối tác YouTube Creators</b> (Điền Quân, 05–07/2021) và hỗ trợ kích hoạt người dùng ứng dụng <b>Savyu</b> (03–05/2021).</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="edu-grid">
+        <article class="edu-card">
+          <div class="edu-tag">Degree · 09/2019 – 12/2023</div>
+          <h3>Bachelor of Marketing</h3>
+          <p><b>Western Sydney University</b> (Vietnam Campus) — Program taught <b>100% in English</b>.</p>
+        </article>
+        <article class="edu-card">
+          <div class="edu-tag">Certification · Data</div>
+          <h3>Google Data Analytics</h3>
+          <p><b>Google Professional Certificate</b> — Structured data cleaning, Excel/Sheets analysis, visualization &amp; SQL basics.</p>
+        </article>
+        <article class="edu-card">
+          <div class="edu-tag">Core Stack &amp; Languages</div>
+          <h3>Tools &amp; Communication</h3>
+          <p><b>Data &amp; Ops:</b> Excel (Pivot, XLOOKUP, SUMIFS), SQL (basic), Google Slides, Meta Suite.<br/><b>Languages:</b> Vietnamese (Native), English (English-taught degree).</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" style="padding-top:10px;">
+    <div class="wrap">
+      <div class="contact-box">
+        <div class="contact-l">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <img src="./avatar.jpg" alt="Lê Ngọc Bảo Nhi" style="width:54px;height:54px;border-radius:12px;object-fit:cover;object-position:50% 18%;border:2px solid #fff;flex-shrink:0;" />
+            <span class="eyebrow" style="background:rgba(255,255,255,0.18);color:#fff;border-color:rgba(255,255,255,0.45);">
+              <span lang="en">Ready for VNG Campus · District 7</span>
+              <span lang="vi">Sẵn sàng làm việc tại VNG Campus · Quận 7</span>
+            </span>
+          </div>
+          <h2><span lang="en">Let's build Zalopay Fixed Deposit together.</span><span lang="vi">Sẵn sàng đồng hành cùng Zalopay Fixed Deposit.</span></h2>
+          <p lang="en">Available full-time (Mon–Fri, 9:00–18:00) at VNG Campus. Happy to share raw Excel tracking templates, campaign QA checklists, and walk through any case study in detail.</p>
+          <p lang="vi">Sẵn sàng làm việc toàn thời gian (T2–T6, 9:00–18:00) tại VNG Campus. Rất mong được chia sẻ chi tiết mẫu theo dõi Excel, quy trình QA và các dự án thực tế trong buổi phỏng vấn.</p>
+        </div>
+        <div class="contact-r">
+          <a class="c-link" href="mailto:lnbaonhi.work@gmail.com">
+            <span>Email</span>
+            <strong>lnbaonhi.work@gmail.com</strong>
+          </a>
+          <a class="c-link" href="tel:+84393285953">
+            <span><span lang="en">Phone / Zalo</span><span lang="vi">Điện thoại / Zalo</span></span>
+            <strong>0393 285 953 (Zalo: 0797 689 852)</strong>
+          </a>
+          <a class="c-link" href="https://linkedin.com/in/lengocbaonhi" target="_blank" rel="noopener">
+            <span>LinkedIn</span>
+            <strong>linkedin.com/in/lengocbaonhi</strong>
+          </a>
+          <button type="button" class="btn btn-primary" id="copy-email" style="align-self:flex-start;margin-top:4px;">
+            <span lang="en">Copy Email Address</span><span lang="vi">Sao chép Email</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Lê Ngọc Bảo Nhi · 2026 · Ho Chi Minh City</span>
+    <span>Prepared for Zalopay (VNG) — Associate Partnership &amp; Project Management Executive (Fixed Deposit)</span>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Campaign asset preview">
+  <div class="lb-panel">
+    <img id="lb-img" src="" alt="Preview" />
+    <div class="lb-foot">
+      <div class="lb-cap" id="lb-cap"></div>
+      <button type="button" class="lb-close" id="lb-close">Close ✕</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    // Lightbox for real campaign assets
+    var lb = document.getElementById("lightbox");
+    var lbImg = document.getElementById("lb-img");
+    var lbCap = document.getElementById("lb-cap");
+    document.querySelectorAll("[data-lb]").forEach(function (el) {
+      el.addEventListener("click", function () {
+        lbImg.src = el.getAttribute("data-lb");
+        lbCap.textContent = el.getAttribute("data-cap") || "";
+        lb.classList.add("open");
+      });
+    });
+    document.getElementById("lb-close").addEventListener("click", function () { lb.classList.remove("open"); });
+    lb.addEventListener("click", function (e) { if (e.target === lb) lb.classList.remove("open"); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") lb.classList.remove("open"); });
+
+    // Language Switcher
+    var root = document.documentElement;
+    var KEY = "lnbn-zp-lang";
+    function setLang(l) {
+      root.setAttribute("data-lang", l);
+      root.setAttribute("lang", l);
+      document.getElementById("lang-en").setAttribute("aria-pressed", l === "en");
+      document.getElementById("lang-vi").setAttribute("aria-pressed", l === "vi");
+      try { localStorage.setItem(KEY, l); } catch (e) {}
+    }
+    var saved = null;
+    try { saved = localStorage.getItem(KEY); } catch (e) {}
+    if (saved === "vi" || saved === "en") setLang(saved);
+
+    document.querySelectorAll(".lang button").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        setLang(btn.getAttribute("data-set"));
+      });
+    });
+
+    // Case Study Filter Tabs
+    var tabs = document.querySelectorAll(".tab-btn");
+    var cards = document.querySelectorAll(".case-card");
+    tabs.forEach(function (tab) {
+      tab.addEventListener("click", function () {
+        var filter = tab.getAttribute("data-filter");
+        tabs.forEach(function (t) { t.setAttribute("aria-selected", t === tab ? "true" : "false"); });
+        cards.forEach(function (card) {
+          var cat = card.getAttribute("data-cat");
+          if (filter === "all" || cat === filter) {
+            card.classList.remove("hidden");
+          } else {
+            card.classList.add("hidden");
+          }
+        });
+      });
+    });
+
+    // Copy Email
+    var cp = document.getElementById("copy-email");
+    cp.addEventListener("click", function () {
+      var en = cp.querySelector('[lang="en"]');
+      var vi = cp.querySelector('[lang="vi"]');
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText("lnbaonhi.work@gmail.com").then(function () {
+          en.textContent = "Email Copied!";
+          vi.textContent = "Đã sao chép!";
+          setTimeout(function () {
+            en.textContent = "Copy Email Address";
+            vi.textContent = "Sao chép Email";
+          }, 2200);
+        });
+      }
+    });
+  })();
+</script>
+</body>
+</html>
