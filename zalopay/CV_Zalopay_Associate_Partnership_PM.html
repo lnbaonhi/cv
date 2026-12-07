@@ -641,6 +641,8 @@
       document.querySelectorAll(".btn-lang").forEach(function (btn) {
         btn.addEventListener("click", function () { setLang(btn.getAttribute("data-set")); });
       });
+      var q = new URLSearchParams(window.location.search).get("lang");
+      if (q === "en" || q === "vi") setLang(q);
     })();
   </script>
 </body>
